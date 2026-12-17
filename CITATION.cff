@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "This citation identifies the collection. For individual results, cite the corresponding working paper and its revision."
+title: Upper Bounds for VASS Reachability in Fixed Dimensions
+authors:
+  - name: OpenVASS
+url: https://github.com/OpenVASS/Reachability-Upper-Bounds
+preferred-citation:
+  type: website
+  title: Upper Bounds for VASS Reachability in Fixed Dimensions
+  authors:
+    - name: OpenVASS
+  year: 2026
+  publisher:
+    name: GitHub
+  url: https://github.com/OpenVASS/Reachability-Upper-Bounds
