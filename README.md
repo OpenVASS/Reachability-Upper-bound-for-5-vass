@@ -38,3 +38,7 @@ Each manuscript includes a timeline and the following disclosure.
 ## Citation
 
 For a mathematical result, cite the individual paper and identify the revision by its Git commit. [CITATION.cff](CITATION.cff) describes the collection.
+
+## License
+
+© 2026 OpenVASS. This repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.en). See [LICENSE](LICENSE) for the full terms.

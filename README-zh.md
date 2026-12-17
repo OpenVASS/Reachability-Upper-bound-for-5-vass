@@ -36,3 +36,7 @@
 ## 引用
 
 引用具体数学结果时，请注明论文题名和对应版本的 Git 提交号。[CITATION.cff](CITATION.cff) 提供整套工作论文的引用信息。
+
+## 许可协议
+
+© 2026 OpenVASS。本仓库内容采用[知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)，完整条款见 [LICENSE](LICENSE)。

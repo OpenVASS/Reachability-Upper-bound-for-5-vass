@@ -4,6 +4,7 @@ title: Reachability Upper Bound for 5-VASS
 authors:
   - name: OpenVASS
 url: https://github.com/OpenVASS/Reachability-Upper-bound-for-5-vass
+license: CC-BY-4.0
 preferred-citation:
   type: website
   title: Reachability Upper Bound for 5-VASS
