@@ -1,19 +1,25 @@
-# 固定维数 VASS 可达性问题的复杂度上界
+# 5-VASS 可达性的复杂度上界
 
 [English](README.md) · **简体中文**
 
-给定带状态向量加法系统（VASS）的两个配置，如果目标配置可达，最短运行可能有多长？这四篇工作论文研究不同维数下的运行长度，并据此给出判定可达性所需的空间或时间上界。
+**[5-VASS 可达性的 5-EXPSPACE 上界（PDF）](paper/5-vass-reachability-5-expspace.pdf)**
 
-## 论文与主要结果
+二进制编码的 5-VASS 点可达性问题属于 **5-EXPSPACE**。只要目标配置可达，就存在一条到达目标的运行，其长度至多为六重指数，塔顶是输入长度的多项式。
 
-| 维数 | 工作论文（PDF） | 可达性复杂度上界 |
-| --- | --- | --- |
-| 4 | [4-VASS 可达性的指数空间上界](paper/4-vass-reachability-expspace.pdf) | EXPSPACE |
-| 5 | [5-VASS 可达性的初等上界](paper/5-vass-reachability-elementary.pdf) | ELEMENTARY |
-| 5 | [5-VASS 可达性的 5-EXPSPACE 上界](paper/5-vass-reachability-5-expspace.pdf) | 5-EXPSPACE |
-| 固定的 $`d \ge 6`$ | [$`d`$-VASS 可达性的 $`\mathbf{F}_{d-3}`$ 上界](paper/d-vass-reachability-fd-minus-3.pdf) | $`\mathbf{F}_{d-3}`$，其中 $`d=6`$ 时为 TOWER |
+较早的论文 [《5-VASS 可达性的初等上界》](paper/5-vass-reachability-elementary.pdf)证明了固定高度的指数塔足以界定运行长度。5-EXPSPACE 一文进一步给出了具体的塔高。
 
-两篇 5-VASS 论文对运行长度的估计精度不同。[初等上界一文](paper/5-vass-reachability-elementary.pdf)证明指数塔的高度可以取为常数。[5-EXPSPACE 一文](paper/5-vass-reachability-5-expspace.pdf)进一步给出六重指数的运行长度上界，塔顶是二进制输入长度的多项式。
+## 为什么收录 4-VASS 和 d-VASS 论文
+
+5-VASS 的结果是在这两篇配套论文的基础上得到的。为方便读者查阅初等上界的证明依据，我们将两篇论文一并收录。初等上界一文第 2.5 节说明了证明如何使用其中的结果。
+
+- [《4-VASS 可达性的指数空间上界》](paper/4-vass-reachability-expspace.pdf)提供了加权平面转移方法。
+- [《$`d`$-VASS 可达性的 $`\mathbf{F}_{d-3}`$ 上界》](paper/d-vass-reachability-fd-minus-3.pdf)提供了有序提取定理。
+
+## 六维及以上的可达性结果
+
+对于固定的 $`d \ge 6`$，[OpenVASS/Reachability-in-Fixed-Dimensions](https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions) 已给出更强的结果。该工作将上界统一为 $`\mathbf{F}_{\lceil d/2 \rceil}`$，并证明了偶数维可达性问题的 $`\mathbf{F}_{d/2}`$-完备性。与本仓库配套论文中的 $`\mathbf{F}_{d-3}`$ 相比，两者在第 6、7 维的上界相同，从第 8 维起该工作的上界更紧。
+
+## Lean
 
 `lean/` 下为每篇论文预留了与 PDF 主文件名相同的空目录。仓库中尚无 Lean 代码。
 
